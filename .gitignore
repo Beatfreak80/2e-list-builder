@@ -1,0 +1,11 @@
+node_modules
+dist
+*.local
+*.log
+test-results
+playwright-report
+.DS_Store
+.vscode/*
+
+# Source books stay out of the repo
+*.pdf
